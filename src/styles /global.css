@@ -1,0 +1,128 @@
+
+/* src/styles/global.css */
+
+:root {
+  /* Paleta de cores azul */
+  --cor-primaria: #0B1F3A;
+  --cor-secundaria: #164E8A;
+  --cor-destaque: #2878B8;
+
+  /* Fundos */
+  --cor-fundo: #ffffff;
+  --cor-fundo-alt: #F4F8FC;
+
+  /* Cores dos textos */
+  --cor-texto: #365675;
+  --cor-texto-secundario: #54708D;
+  --cor-texto-invertido: #ffffff;
+  --cor-texto-invertido-suave: #E0EDFA;
+
+  /* Bordas */
+  --cor-borda: #E0EDFA;
+
+  /* Cor do Hero */
+  --cor-hero-fim: #164E8A;
+
+  /* Degradês globais */
+  --degrade-marca: linear-gradient(
+    90deg,
+    #164E8A,
+    #2878B8
+  );
+
+  --degrade-hero: linear-gradient(
+    135deg,
+    #0B1F3A,
+    #164E8A,
+    #2878B8
+  );
+
+  /* Variáveis estruturais */
+  --borda-raio: 8px;
+  --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  --sombra-cartao-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --espacamento-secao: 4rem;
+}
+
+/* Configuração geral */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Títulos */
+h1,
+h2,
+h3 {
+  color: var(--cor-primaria);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+/* Parágrafos */
+p {
+  margin-bottom: 1rem;
+}
+
+/* Links */
+a {
+  color: var(--cor-secundaria);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--cor-destaque);
+  text-decoration: underline;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Seções */
+.secao {
+  padding: var(--espacamento-secao) 0;
+}
+
+.secao-alt {
+  background-color: var(--cor-fundo-alt);
+}
+
+/* Botões */
+.btn {
+  display: inline-block;
+  background-color: var(--cor-secundaria);
+  color: var(--cor-texto-invertido);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--borda-raio);
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--cor-primaria);
+  color: var(--cor-texto-invertido);
+  text-decoration: none;
+}

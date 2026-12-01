@@ -1,20 +1,62 @@
+
 ---
 import LayoutBase from '../layouts/LayoutBase.astro';
+import Cartao from '../components/cartao.astro';
 import { empresa } from '../data/empresa.js';
 ---
 
 <LayoutBase 
-	titulo="Início" 
-	descricao={`Bem-vindo à ${empresa.nome}. ${empresa.slogan}`}
+    titulo="Início" 
+    descricao={`Bem-vindo à ${empresa.nome}. ${empresa.slogan}`}
 >
-	<section>
-		<h1>{empresa.slogan}</h1>
-		<p>{empresa.missao}</p>
-		<a href="/contato">Fale Conosco</a>
-	</section>
+    <section class="hero">
+        <div class="container">
+            <h1>{empresa.slogan}</h1>
+            <p class="hero-descricao">{empresa.missao}</p>
+            <a href="/contato" class="btn">Fale Conosco</a>
+        </div>
+    </section>
 
-	<section>
-		<h2>Quem Atendemos</h2>
-		<p>{empresa.publicoAlvo}</p>
-	</section>
+    <section class="publico secao secao-alt">
+        <div class="container">
+            <h2>Quem Atendemos</h2>
+            <Cartao>
+                <p class="texto-publico">{empresa.publicoAlvo}</p>
+            </Cartao>
+        </div>
+    </section>
 </LayoutBase>
+
+<style>
+    .hero {
+        background: linear-gradient(135deg, #0B1F3A, #164E8A, #2878B8);
+        color: #FFFFFF;
+        padding: 6rem 0;
+    }
+
+    .hero h1 {
+        color: #FFFFFF;
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.1;
+        max-width: 800px;
+    }
+
+    .hero-descricao {
+        font-size: 1.25rem;
+        max-width: 700px;
+        margin-bottom: 2rem;
+        color: #E0EDFA;
+    }
+
+    .publico h2 {
+        margin-bottom: 2rem;
+        color: #164E8A;
+    }
+
+    .texto-publico {
+        margin-bottom: 0;
+        font-size: 1.125rem;
+        color: #365675;
+    }
+</style>
